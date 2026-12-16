@@ -1,0 +1,11 @@
+*.xlsx
+*.log
+*.json
+*.txt
+!requirements.txt
+.env*
+*.key
+*.pem
+__pycache__/
+data/
+.venv/

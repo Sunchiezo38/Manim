@@ -41,6 +41,10 @@
 | [Telegram-бот с NanoGPT](projects/nanogpt-telegram) | Ведёт отдельную историю для каждого пользователя, учитывает суточные лимиты и проверяет повторную доставку сообщений через SQLite. |
 | [GPU Switcher](projects/gpu-switcher) | Освобождает видеокарту для запроса к Ollama или LM Studio, проверяет выгрузку модели и возобновляет фоновый процесс в Windows. |
 
+## Автоматизация отчётности
+
+[Доброе кафе](projects/dobroe-cafe-bot) — Telegram-бот для ежедневного учёта посещаемости дошкольных групп. Принимает отчёты, проверяет повторные отправки, обновляет Excel и по желанию ведёт журнал изменений в Google Таблицах. [Семь автономных тестов](projects/dobroe-cafe-bot/test_reports.py) проверяют запись и исправление данных на вымышленных примерах.
+
 ## Инструменты и прототипы
 
 - [Lisikha Probe](https://github.com/Sunchiezo38/Manim/tree/main) — диагностика Wi-Fi и мобильного подключения на Android, Kotlin.
@@ -52,15 +56,15 @@
 
 ## Как запустить тесты
 
-В этой ветке собраны девять проектов. [Скрипт проверки](check.py) запускает автономные тесты пяти Python-проектов. Для повторения проверки в Linux понадобятся Python 3.12, FFmpeg с libx264 и ffprobe.
+В этой ветке собраны десять проектов. [Скрипт проверки](check.py) запускает автономные тесты шести Python-проектов. Для повторения проверки в Linux понадобятся Python 3.12, FFmpeg с libx264 и ffprobe.
 
 ```bash
 git clone --branch portfolio --single-branch https://github.com/Sunchiezo38/Manim.git ai-portfolio
 cd ai-portfolio
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install numpy scipy Pillow
+python -m pip install numpy scipy Pillow pandas openpyxl
 python check.py
 ```
 
-При проверке в Linux прошли 102 теста, один тест пропущен из-за зависимости от Windows. Отдельно выполнены [13 проверок логики на C](projects/cmd-paste). Интерфейсы Windows и Android, сцены Blender и обращения к внешним сервисам требуют отдельных проверок.
+При проверке в Linux прошли 109 тестов, один тест пропущен из-за зависимости от Windows. Отдельно выполнены [13 проверок логики на C](projects/cmd-paste). Интерфейсы Windows и Android, сцены Blender и обращения к внешним сервисам требуют отдельных проверок.
