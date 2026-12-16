@@ -1,0 +1,13 @@
+LIBRARY KERNEL32.dll
+EXPORTS
+ExitProcess
+GetModuleHandleW
+CreateMutexW
+GetLastError
+CloseHandle
+Sleep
+GetTickCount
+GlobalLock
+GlobalUnlock
+GlobalSize
+lstrcmpW

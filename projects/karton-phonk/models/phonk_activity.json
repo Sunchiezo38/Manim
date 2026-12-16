@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "kind": "phonk_activity_kmeans",
+  "feature_names": [
+    "log_rms",
+    "bass_power_ratio",
+    "positive_spectral_flux",
+    "spectral_centroid",
+    "crest_factor"
+  ],
+  "sample_rate": 16000,
+  "window_seconds": 2.0,
+  "hop_seconds": 1.0,
+  "mean": [
+    -1.3555693000405182,
+    0.4108050150725861,
+    2.8430241930324622,
+    0.09647006287687358,
+    4.424528289726846
+  ],
+  "scale": [
+    1.8651149325565686,
+    0.2589657381301572,
+    1.217117726772977,
+    0.08448112514211578,
+    2.1046246219079343
+  ],
+  "centers": [
+    [
+      -0.7639991123916402,
+      -1.4090676830768858,
+      0.05593772200484724,
+      0.6540512410620423,
+      0.26491820545888284
+    ],
+    [
+      0.3286930659883923,
+      0.46788242369525224,
+      0.4243246771618341,
+      0.0387377045735377,
+      -0.0013027607814184356
+    ],
+    [
+      0.3397151889836618,
+      0.816279903462806,
+      -0.639853085542952,
+      -0.7298911914688763,
+      -0.27232998166001765
+    ]
+  ],
+  "states": [
+    "calm",
+    "build",
+    "drop"
+  ],
+  "counts": [
+    298,
+    395,
+    288
+  ],
+  "train_windows": 981,
+  "seed": 7,
+  "training_inertia_per_window": 3.3347277444336365,
+  "training_sources": [
+    {
+      "filename": "HoliznaCC0-ONLY-HUMAN.ogg",
+      "sha256": "49e41e93948305a5545804092f67e4171ed0143716a7d104277818a46b18900c",
+      "duration": 235.009,
+      "windows": 235
+    },
+    {
+      "filename": "HoliznaCC0-Pantheon.ogg",
+      "sha256": "e83d6baa975711cd9e97ae56f755c89dc47db2731af5c93db70dac8484a79da2",
+      "duration": 192.409,
+      "windows": 192
+    },
+    {
+      "filename": "HoliznaCC0-Phonk-Remix.ogg",
+      "sha256": "c6b9f109d4497771aadc18854468baa289e7391cc99d298639098b21d24baa88",
+      "duration": 169.465,
+      "windows": 169
+    },
+    {
+      "filename": "HoliznaCC0-Phonk-ish.ogg",
+      "sha256": "883d58e234f5029e29838c878377c187fb86bd0688ae3e064ae7c9f4859f9974",
+      "duration": 145.537,
+      "windows": 145
+    },
+    {
+      "filename": "HoliznaCC0-Re-Adusjtment.ogg",
+      "sha256": "a5dd648ec52251be77a376c2d143424b09fc99dfbce6cdf69de4cfe98bcb6444",
+      "duration": 242.713,
+      "windows": 240
+    }
+  ],
+  "limitations": "Unsupervised activity clusters ordered by RMS. State 'drop' is only a high-activity candidate. No human taste, visual quality, true musical drops or genre recognition was trained. Training inertia is not a held-out accuracy score."
+}

@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+scipy>=1.14,<2
+Pillow>=11.3,<14
+imageio-ffmpeg==0.6.0
+pillow-heif>=1.1,<2
+tkinterdnd2>=0.4.3,<0.5

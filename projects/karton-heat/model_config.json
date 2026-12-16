@@ -1,0 +1,107 @@
+{
+  "project": "KARTON HEAT / Z9 mini concept prototypes",
+  "units": "millimetres; Blender scene geometry is stored in metres",
+  "revision": "0.1-2026-10-03",
+  "engineering_status": "VISUAL AND FITTING CONCEPT. NOT VALIDATED FOR MANUFACTURING.",
+  "donor": {
+    "name": "Antminer Z9 mini",
+    "assembly_mm": [
+      206,
+      124,
+      155
+    ],
+    "hashboard_count": 3,
+    "individual_board_dimensions": "UNVERIFIED visual placeholder"
+  },
+  "immersion": {
+    "base_mm": [
+      460,
+      230,
+      12
+    ],
+    "overall_target_mm": [
+      460,
+      230,
+      320
+    ],
+    "tank_external_mm": [
+      220,
+      170,
+      220
+    ],
+    "tank_wall_mm": 6,
+    "tank_internal_mm": [
+      208,
+      158,
+      208
+    ],
+    "liquid_height_mm": 188,
+    "liquid_litres_before_displacement": 6.178432,
+    "hashboard_visual_mm": [
+      55,
+      3,
+      170
+    ],
+    "radiator_visual_mm": [
+      125,
+      30,
+      280
+    ],
+    "fans": "2 x 120 x 25 mm visual placeholder",
+    "pump_visual_mm": [
+      65,
+      65,
+      65
+    ],
+    "psu_visual_mm": [
+      220,
+      110,
+      62
+    ]
+  },
+  "home": {
+    "overall_target_mm": [
+      350,
+      280,
+      360
+    ],
+    "outer_panel_mm": 5,
+    "fan_mm": 140,
+    "cooling": "air-cooled concept with purchased original heatsinks; no immersion loop"
+  },
+  "garage": {
+    "overall_target_mm": [
+      350,
+      230,
+      240
+    ],
+    "rail_mm": 12,
+    "fan_mm": 140,
+    "cooling": "open air-cooled frame"
+  },
+  "manufacturing_notes": [
+    "FDM parts are exterior panels, prototype frames and ducts only.",
+    "Purchased transparent tank; no FDM vessel assumed watertight.",
+    "Purchased PSU, heatsinks, radiator, fans, pump, fittings and electrical protection.",
+    "All hole positions, board envelopes and mounting interfaces must be measured on actual donor hardware.",
+    "Temperature, creepage/clearance, fluid compatibility, leakage, noise and electrical protection are not validated.",
+    "STL geometry uses millimetres. Check scale in slicer. Prototype files are not certified production parts."
+  ],
+  "printed_window_revision": {
+    "based_on": "01_AQUA_immersion",
+    "filename": "01b_AQUA_printed_window_concept.blend",
+    "outer_bbox_mm": [
+      461.9,
+      230,
+      319
+    ],
+    "vessel": "opaque printed bottom and sidewall concept; purchased acrylic front/back windows with separate gaskets and compression bezels",
+    "seal_status": "UNVERIFIED; no pressure or leakage validation",
+    "optional_sbc_mm": [
+      65,
+      30,
+      1.6
+    ],
+    "offline_operation": "hardware envelope only; firmware and safety behaviour unverified"
+  }
+}
