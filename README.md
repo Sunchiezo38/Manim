@@ -16,7 +16,7 @@
 
 Я соавтор и один из правообладателей программы *Screen capture-resistant DWM for videos*. Свидетельство Роспатента **№ 2026667787 от 9 июня 2026 года**.
 
-[Разбор эксперимента](RESEARCH.md) · [Код и материалы работы](https://github.com/Sunchiezo38/wm_video)
+[Разбор эксперимента](RESEARCH.md) · [Код и материалы работы](https://github.com/Sunchiezo38/wm_video) · [VWM-2293 v5](https://github.com/Sunchiezo38/wm2293-cloud-v5/blob/master/README_v5.md)
 
 | Проект | Задача и результат |
 | --- | --- |
@@ -41,7 +41,20 @@
 | [Telegram-бот с NanoGPT](projects/nanogpt-telegram) | Ведёт отдельную историю для каждого пользователя, учитывает суточные лимиты и проверяет повторную доставку сообщений через SQLite. |
 | [GPU Switcher](projects/gpu-switcher) | Освобождает видеокарту для запроса к Ollama или LM Studio, проверяет выгрузку модели и возобновляет фоновый процесс в Windows. |
 
-## Автоматизация отчётности
+### Ещё проекты по обработке видео и звука
+
+- [AI Moto Video Editor](https://github.com/Sunchiezo38/ai-moto-video-editor/tree/feat/universal-video-editor-service) — локальный редактор мотоблогов. Строит каталог событий, подбирает планы и поддерживает продолжение работы с сохранённого этапа.
+- [Insta360 Shorts Engine](projects/insta360-shorts-engine) — планирование монтажа из панорамной съёмки. Модуль сопоставляет смену планов с ритмом и сглаживает повороты камеры.
+- [Karton Motion Studio](https://github.com/Sunchiezo38/karton-motion-studio) — короткие ролики, анимация и синхронизированные с речью субтитры.
+- [Mega Kartoon Film Shorts](https://github.com/Sunchiezo38/mega-kartoon-film-shorts) — монтаж по сценам с проверкой субтитров через локальное распознавание речи и кадрированием по лицам.
+- [Math Content Farm](https://github.com/Sunchiezo38/math-content-farm) — конвейер математических видео от раскадровки через Manim и озвучку до контроля итоговых кадров.
+- [Генерация сценарных музыкальных миксов](https://github.com/Sunchiezo38/Diploma) — исследовательский проект с программой генерации, экспериментами и результатами рендера.
+
+## Прикладные сервисы
+
+[Лисиха · VPNMK](projects/vpnmk) — автономная демонстрация выбора маршрута по задержке и загрузке. Алгоритм закрепляет решение за сеансом и отбрасывает устаревшие измерения.
+
+[Rep Desk](https://github.com/Sunchiezo38/rep-desk) — интерактивная онлайн-доска для занятий по математике, TypeScript и Python.
 
 [Доброе кафе](projects/dobroe-cafe-bot) — Telegram-бот для ежедневного учёта посещаемости дошкольных групп. Принимает отчёты, проверяет повторные отправки, обновляет Excel и по желанию ведёт журнал изменений в Google Таблицах. [Семь автономных тестов](projects/dobroe-cafe-bot/test_reports.py) проверяют запись и исправление данных на вымышленных примерах.
 
@@ -56,7 +69,7 @@
 
 ## Как запустить тесты
 
-В этой ветке собраны десять проектов. [Скрипт проверки](check.py) запускает автономные тесты шести Python-проектов. Для повторения проверки в Linux понадобятся Python 3.12, FFmpeg с libx264 и ffprobe.
+В этой ветке собраны двенадцать проектов. Для остальных работ приведены прямые ссылки на репозитории. [Скрипт проверки](check.py) запускает автономные тесты шести Python-проектов. Для повторения проверки в Linux понадобятся Python 3.12, FFmpeg с libx264 и ffprobe.
 
 ```bash
 git clone --branch portfolio --single-branch https://github.com/Sunchiezo38/Manim.git ai-portfolio

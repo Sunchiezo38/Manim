@@ -1,0 +1,35 @@
+target_duration_sec: 30
+output_width: 1080
+output_height: 1920
+output_fps: 30
+seed: 42
+analysis:
+  sample_fps: 2
+  window_sec: 2.0
+  proxy_width: 320
+selection:
+  min_clip_sec: 1.0
+  max_clip_sec: 4.0
+  static_penalty: 0.8
+  repetition_penalty: 0.7
+  diversity_weight: 0.6
+camera:
+  forward_yaw: 0
+  default_pitch: -5
+  default_fov: 90
+  max_yaw_speed_deg_sec: 120
+  max_pitch_speed_deg_sec: 45
+  camera_smoothing: 0.65
+  blocked_yaw_ranges: []
+  blocked_pitch_ranges: []
+  wearer_face_penalty: 1.0
+  static_body_penalty: 0.8
+music:
+  beat_sync: true
+  max_cut_beat_error_ms: 100
+render:
+  codec: h264
+  crf: 18
+  preset: medium
+  original_audio_mix: 0.0
+
